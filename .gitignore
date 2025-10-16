@@ -1,0 +1,24 @@
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Archivos backup
+*.backup
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Carpetas de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
